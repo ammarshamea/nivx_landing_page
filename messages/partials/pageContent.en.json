@@ -1,0 +1,167 @@
+{
+  "home": {
+    "details": {
+      "eyebrow": "Why NIVX?",
+      "title": "One system instead of daily chaos",
+      "intro": "NIVX builds software for store owners and service businesses — orders, debts, tasks, and reports in one place.",
+      "body": "We don't sell pretty demos. We build what you open every morning — on mobile, WhatsApp, or a dashboard."
+    },
+    "checklist": {
+      "c1": "Ready store system: orders, debts, tasks, reports",
+      "c2": "iOS & Android apps with full Arabic UI",
+      "c3": "WhatsApp and Telegram bots for replies and alerts",
+      "c4": "Support and updates after launch — the system keeps running"
+    },
+    "highlights": {
+      "store": { "title": "For stores", "desc": "Replace notebooks and WhatsApp threads with organized orders and debts." },
+      "automation": { "title": "Automation", "desc": "Payment reminders, stock alerts, and auto-replies to customers." },
+      "support": { "title": "Ongoing support", "desc": "We stay after delivery — fixes, updates, and improvements." }
+    }
+  },
+  "services": {
+    "banner": {
+      "eyebrow": "Our services",
+      "title": "Software solutions for your store or project",
+      "subtitle": "From planning to development and support — everything you need for a system that runs every day."
+    },
+    "details": {
+      "eyebrow": "What we offer",
+      "title": "Full-stack services — not just one piece",
+      "intro": "We cover the full project cycle: understand your needs, build, deliver, and run it with you.",
+      "body": "Pick one service or combine them — store system + WhatsApp bot + dashboard — based on what your business actually needs."
+    },
+    "checklist": {
+      "c1": "Free needs session before any commitment",
+      "c2": "Clear quote — scope, timeline, and deliverables",
+      "c3": "Weekly updates during development",
+      "c4": "Hands-on training on delivery day",
+      "c5": "Technical support after launch"
+    },
+    "highlights": {
+      "scope": { "title": "Clear scope", "desc": "We know exactly what we build before we start — no surprises." },
+      "delivery": { "title": "Fast delivery", "desc": "First working prototype in under 14 days." },
+      "support": { "title": "After launch", "desc": "Maintenance, updates, and continuous improvements." }
+    }
+  },
+  "capabilities": {
+    "banner": {
+      "eyebrow": "Capabilities",
+      "title": "Production-ready engineering",
+      "subtitle": "Mobile, servers, databases, and automation — built for real use, not demos only."
+    },
+    "details": {
+      "eyebrow": "How we build",
+      "title": "Proven tech and scalable systems",
+      "intro": "We use modern open-source tools — React Native, TypeScript, Node.js, PostgreSQL, and Next.js.",
+      "body": "Every project is architected for stability: organized APIs, secure databases, and simple UIs for non-technical users."
+    },
+    "checklist": {
+      "c1": "Native-like mobile apps with React Native",
+      "c2": "APIs and dashboards with Node.js and Next.js",
+      "c3": "Telegram and WhatsApp Business bots",
+      "c4": "Reliable PostgreSQL databases"
+    },
+    "highlights": {
+      "mobile": { "title": "Mobile", "desc": "iOS and Android — RTL, offline-ready, fast." },
+      "backend": { "title": "Backend", "desc": "Secure APIs, roles, and live reports." },
+      "automation": { "title": "Automation", "desc": "Automatic workflows — orders, alerts, collections." }
+    }
+  },
+  "products": {
+    "banner": {
+      "eyebrow": "Our products",
+      "title": "Ready-made systems you can customize",
+      "subtitle": "Products we use with real clients — from store systems to gaming lounges."
+    },
+    "details": {
+      "eyebrow": "What's available",
+      "title": "Real products — not ideas on paper",
+      "intro": "NIVX Store for retail, NIVX Time for gaming lounges, and custom projects on request.",
+      "body": "Start with a ready product and customize it for your store, or build from scratch if you need something unique."
+    },
+    "checklist": {
+      "c1": "NIVX Store — orders, debts, installments, tasks",
+      "c2": "NIVX Time — bookings, sessions, payments",
+      "c3": "Full customization for your business type",
+      "c4": "UI preview before you commit"
+    },
+    "highlights": {
+      "store": { "title": "NIVX Store", "desc": "Complete mobile store system." },
+      "time": { "title": "NIVX Time", "desc": "Gaming lounge and service management." },
+      "custom": { "title": "Custom", "desc": "We build what fits if ready-made doesn't." }
+    }
+  },
+  "process": {
+    "banner": {
+      "eyebrow": "Our process",
+      "title": "From idea to a system that runs every day",
+      "subtitle": "Clear steps — you know what happens at each stage and when to expect results."
+    },
+    "details": {
+      "eyebrow": "How we work",
+      "title": "A transparent process without jargon",
+      "intro": "Five steps from first contact to ongoing support — no complicated terminology.",
+      "body": "We update you weekly during build and deliver a ready-to-use system with full training."
+    },
+    "checklist": {
+      "c1": "Contact via form or WhatsApp",
+      "c2": "Needs session (30–60 minutes)",
+      "c3": "Clear technical and financial proposal",
+      "c4": "Build with weekly updates",
+      "c5": "Delivery + training + support"
+    },
+    "highlights": {
+      "discovery": { "title": "Discovery", "desc": "We analyze your business before writing code." },
+      "build": { "title": "Build", "desc": "Incremental development with weekly previews." },
+      "launch": { "title": "Launch", "desc": "Delivery, training, and post-launch follow-up." }
+    }
+  },
+  "about": {
+    "banner": {
+      "eyebrow": "About us",
+      "title": "An engineering team that understands stores",
+      "subtitle": "NIVX is developers — not a design agency. We build systems that run real businesses every day."
+    },
+    "details": {
+      "eyebrow": "Our mission",
+      "title": "We build what gets used — not what gets shown once",
+      "intro": "We started because store owners run everything on WhatsApp and notebooks. We decided to fix that with software.",
+      "body": "We focus on the Arab market — stores, workshops, services, and lounges — where operational chaos costs you time and money."
+    },
+    "checklist": {
+      "c1": "Engineering team — React Native, TypeScript, Node.js",
+      "c2": "12+ systems and products delivered",
+      "c3": "Focus on local stores and services",
+      "c4": "Long-term partnership — not a one-off project"
+    },
+    "highlights": {
+      "focus": { "title": "Focus", "desc": "Orders, debts, tasks — real daily problems." },
+      "approach": { "title": "Approach", "desc": "Engineering first — clean, maintainable code." },
+      "commitment": { "title": "Commitment", "desc": "We stay with you after launch." }
+    }
+  },
+  "contact": {
+    "banner": {
+      "eyebrow": "Contact us",
+      "title": "Start a conversation — we reply within 24 hours",
+      "subtitle": "Have an idea, a daily problem, or want a quote? Message us via the form or WhatsApp."
+    },
+    "details": {
+      "eyebrow": "Before you message",
+      "title": "How to get a faster reply",
+      "intro": "The clearer your description, the more precise our reply — you don't need a full plan, just describe your problem.",
+      "body": "Mention your business type, daily pain point, and whether you need a store system, app, or bot."
+    },
+    "checklist": {
+      "c1": "Reply within 24 business hours",
+      "c2": "Initial consultation with no obligation",
+      "c3": "Contact via WhatsApp or the form",
+      "c4": "Clear proposal after we understand your needs"
+    },
+    "highlights": {
+      "response": { "title": "Fast reply", "desc": "We review your request and schedule a call." },
+      "consultation": { "title": "Consultation", "desc": "A short session to understand your needs." },
+      "followup": { "title": "Follow-up", "desc": "Technical and financial proposal after the session." }
+    }
+  }
+}

@@ -1,26 +1,382 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #050505;
+  --surface: #0f0f0f;
+  --card: #141414;
+  --card-hover: #1a1a1a;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-accent: rgba(232, 25, 44, 0.4);
+  --red: #e8192c;
+  --red-muted: rgba(232, 25, 44, 0.12);
+  --red-glow: rgba(232, 25, 44, 0.25);
+  --white: #ffffff;
+  --white-60: rgba(255, 255, 255, 0.6);
+  --white-40: rgba(255, 255, 255, 0.4);
+  --white-20: rgba(255, 255, 255, 0.2);
+  --white-08: rgba(255, 255, 255, 0.08);
+  --amber: #f59e0b;
+  --green: #22c55e;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-background: var(--bg);
+  --color-foreground: var(--white);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--white);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* RTL support */
+[dir="rtl"] {
+  font-family: "IBM Plex Sans Arabic", var(--font-sans), system-ui, sans-serif;
+}
+
+/* Glass card */
+.glass {
+  background: rgba(20, 20, 20, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+}
+
+/* Row highlight pulse */
+@keyframes rowGlow {
+  0%, 100% { border-color: rgba(232, 25, 44, 0.5); }
+  50% { border-color: rgba(232, 25, 44, 1); }
+}
+.row-highlight {
+  border-left: 2px solid rgba(232, 25, 44, 0.5);
+  background: rgba(232, 25, 44, 0.04);
+  animation: rowGlow 2.5s ease-in-out infinite;
+}
+
+/* Tab content transition */
+.tab-content {
+  opacity: 1;
+  transition: opacity 100ms ease;
+}
+.tab-content.switching {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-enter {
+    animation: pageEnter 0.25s ease-out both;
+  }
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-enter {
+    animation: none;
+  }
+}
+
+/* Section fade-in on scroll (GSAP-free, CSS only) */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom neon scrollbar (native thumb ignores box-shadow in Chrome) */
+@keyframes neonScrollbarPulse {
+  0%, 100% {
+    box-shadow:
+      0 0 6px #ff3d55,
+      0 0 14px rgba(232, 25, 44, 0.95),
+      0 0 28px rgba(232, 25, 44, 0.65),
+      0 0 44px rgba(232, 25, 44, 0.35),
+      inset 0 1px 0 rgba(255, 255, 255, 0.35),
+      inset 0 0 12px rgba(255, 120, 140, 0.25);
+  }
+  50% {
+    box-shadow:
+      0 0 10px #ff6b7a,
+      0 0 22px rgba(232, 25, 44, 1),
+      0 0 38px rgba(232, 25, 44, 0.85),
+      0 0 56px rgba(232, 25, 44, 0.45),
+      inset 0 1px 0 rgba(255, 255, 255, 0.45),
+      inset 0 0 16px rgba(255, 150, 165, 0.35);
+  }
+}
+
+.neon-scrollbar-track {
+  width: 8px;
+  padding: 3px 2px;
+  overflow: visible;
+}
+
+.neon-scrollbar-thumb {
+  position: relative;
+  width: 4px;
+  margin-inline-start: auto;
+  margin-inline-end: 0;
+  border-radius: 999px;
+  overflow: visible;
+  background: linear-gradient(
+    180deg,
+    #ffb3bc 0%,
+    #ff4560 12%,
+    #e8192c 50%,
+    #c41525 88%,
+    #ff5a6a 100%
+  );
+  border: 1px solid rgba(255, 180, 190, 0.75);
+  animation: neonScrollbarPulse 2.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.neon-scrollbar-thumb::before {
+  content: "";
+  position: absolute;
+  inset: -2px -4px;
+  border-radius: inherit;
+  background: inherit;
+  filter: blur(5px);
+  opacity: 0.8;
+  z-index: -1;
+}
+
+.neon-scrollbar-thumb::after {
+  content: "";
+  position: absolute;
+  inset: 1px 2px;
+  border-radius: inherit;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.55) 0%,
+    rgba(255, 255, 255, 0.08) 35%,
+    transparent 60%
+  );
+  pointer-events: none;
+}
+
+[dir="rtl"] .neon-scrollbar-thumb {
+  margin-inline-start: 0;
+  margin-inline-end: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .neon-scrollbar-thumb {
+    animation: none;
+    box-shadow:
+      0 0 8px rgba(232, 25, 44, 0.8),
+      0 0 18px rgba(232, 25, 44, 0.45);
+  }
+}
+
+/* Legacy webkit rules — kept for browsers without custom overlay */
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: transparent;
+}
+
+/* ── Animation base states ─────────────────────────────────────────────────── */
+
+/* GSAP will animate these — initial states */
+.gsap-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.gsap-reveal-left {
+  opacity: 0;
+  transform: translateX(-60px);
+}
+
+.gsap-reveal-right {
+  opacity: 0;
+  transform: translateX(60px);
+}
+
+.gsap-scale-in {
+  opacity: 0;
+  transform: scale(0.88);
+}
+
+.gsap-clip {
+  clip-path: inset(0 0 100% 0);
+}
+
+/* Scroll progress bar — red neon */
+@keyframes neonScrollFlow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+@keyframes neonScrollPulse {
+  0%, 100% {
+    box-shadow:
+      0 0 4px #e8192c,
+      0 0 12px rgba(232, 25, 44, 0.85),
+      0 0 28px rgba(232, 25, 44, 0.45),
+      0 2px 24px rgba(232, 25, 44, 0.25);
+  }
+  50% {
+    box-shadow:
+      0 0 6px #ff5a6a,
+      0 0 18px rgba(232, 25, 44, 1),
+      0 0 40px rgba(232, 25, 44, 0.65),
+      0 2px 32px rgba(232, 25, 44, 0.35);
+  }
+}
+
+#scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  z-index: 100;
+  transform-origin: left;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    #c41525 0%,
+    #e8192c 20%,
+    #ff6b7a 50%,
+    #e8192c 80%,
+    #c41525 100%
+  );
+  background-size: 200% 100%;
+  animation: neonScrollFlow 2.5s linear infinite, neonScrollPulse 2s ease-in-out infinite;
+}
+
+#scroll-progress::after {
+  content: "";
+  position: absolute;
+  inset: -2px 0;
+  background: inherit;
+  filter: blur(6px);
+  opacity: 0.75;
+  z-index: -1;
+}
+
+[dir="rtl"] #scroll-progress {
+  left: auto;
+  right: 0;
+  transform-origin: right;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #scroll-progress {
+    animation: none;
+    box-shadow:
+      0 0 8px rgba(232, 25, 44, 0.7),
+      0 0 16px rgba(232, 25, 44, 0.35);
+  }
+}
+
+/* Preloader */
+#preloader {
+  position: fixed;
+  inset: 0;
+  background: #050505;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 24px;
+}
+
+#preloader.hidden {
+  pointer-events: none;
+}
+
+/* Magnetic hover effect base */
+.magnetic {
+  display: inline-block;
+  transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Text split word wrapper */
+.word-wrap {
+  overflow: hidden;
+  display: inline-block;
+}
+
+/* Noise overlay for texture */
+.noise-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+}
+
+/* Three.js canvas */
+#hero-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Red accent diagonal line */
+.diagonal-accent {
+  position: absolute;
+  width: 1px;
+  background: linear-gradient(180deg, transparent, rgba(232,25,44,0.6), transparent);
+  pointer-events: none;
+}
+
+/* Glow card hover */
+.glow-card {
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+.glow-card:hover {
+  border-color: rgba(232, 25, 44, 0.3) !important;
+  box-shadow: 0 0 32px rgba(232, 25, 44, 0.08), 0 8px 32px rgba(0,0,0,0.4);
+  transform: translateY(-2px);
 }

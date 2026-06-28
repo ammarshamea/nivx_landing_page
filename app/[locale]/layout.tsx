@@ -1,0 +1,38 @@
+import { NextIntlClientProvider } from "next-intl";
+import { getMessages } from "next-intl/server";
+import { notFound } from "next/navigation";
+import { routing } from "@/i18n/routing";
+import SmoothScrollProvider from "@/components/providers/SmoothScrollProvider";
+import LocaleAttributes from "@/components/providers/LocaleAttributes";
+import NeonScrollbar from "@/components/ui/NeonScrollbar";
+import SiteShell from "@/components/layout/SiteShell";
+
+type Props = {
+  children: React.ReactNode;
+  params: Promise<{ locale: string }>;
+};
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+export default async function LocaleLayout({ children, params }: Props) {
+  const { locale } = await params;
+
+  if (!routing.locales.includes(locale as "ar" | "en")) {
+    notFound();
+  }
+
+  const messages = await getMessages();
+  const dir = locale === "ar" ? "rtl" : "ltr";
+
+  return (
+    <NextIntlClientProvider messages={messages}>
+      <LocaleAttributes locale={locale} dir={dir} />
+      <SmoothScrollProvider>
+        <NeonScrollbar />
+        <SiteShell>{children}</SiteShell>
+      </SmoothScrollProvider>
+    </NextIntlClientProvider>
+  );
+}
