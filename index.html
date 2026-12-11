@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIVX | أكاديمية برمجة واستوديو تطوير</title>
+<meta name="description" content="NIVX: أكاديمية برمجة عملية واستوديو تطوير برمجيات. A hands-on coding academy and software studio.">
+<meta name="theme-color" content="#050507">
+<meta property="og:title" content="NIVX | Code academy and software studio">
+<meta property="og:description" content="We code the future, and teach you to build it.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&family=Michroma&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="nivx" viewBox="-6 -6 609 723"><polygon points="250,361 250,356 393,356 399,361 511,463 511,458 597,536 597,711" fill="#E5262E"/><polygon points="266.8,368 396.3,368 590,544.1 590,694" fill="#000"/><polygon points="0,0 0,404 180,577 180,457 98,371 98,223 250,361 399,361" fill="#F4F4F6"/><polygon points="456,97 456,212 511,273 511,463 597,541 597,230" fill="#F4F4F6"/><polygon points="0,0 401.2,363 390.8,363 0,9.4" fill="#E5262E"/></symbol>
+<symbol id="i-py" viewBox="0 0 160 120"><rect x="18" y="18" width="124" height="84" rx="8"/><path d="M18 38h124"/><circle cx="30" cy="28" r="2.5" stroke="#FF4D55"/><circle cx="40" cy="28" r="2.5"/><path d="M32 56l12 9-12 9"/><path d="M52 74h26" stroke="#FF4D55"/><path d="M32 90h44M84 90h20" opacity=".5"/></symbol>
+<symbol id="i-bot" viewBox="0 0 160 120"><rect x="20" y="20" width="84" height="46" rx="12"/><path d="M38 66v14l16-14"/><path d="M36 38h52M36 50h32" opacity=".5"/><path d="M92 104l48-22-16 40-9-15z" stroke="#FF4D55"/><path d="M115 107l25-25" stroke="#FF4D55"/></symbol>
+<symbol id="i-web" viewBox="0 0 160 120"><rect x="14" y="18" width="132" height="86" rx="8"/><path d="M14 36h132"/><circle cx="26" cy="27" r="2.5" stroke="#FF4D55"/><rect x="26" y="46" width="30" height="48" rx="3" opacity=".5"/><rect x="66" y="46" width="68" height="24" rx="3" stroke="#FF4D55"/><path d="M66 80h68M66 90h40" opacity=".5"/></symbol>
+<symbol id="i-iot" viewBox="0 0 160 120"><rect x="50" y="34" width="60" height="56" rx="6"/><rect x="68" y="50" width="24" height="24" rx="2" stroke="#FF4D55"/><path d="M62 34V22M80 34V22M98 34V22M62 102V90M80 102V90M98 102V90M50 48H38M50 62H38M50 76H38M122 62h-12M122 76h-12"/><path d="M120 34a14 14 0 0 1 14 14M120 22a26 26 0 0 1 26 26" stroke="#FF4D55"/></symbol>
+<symbol id="i-mob" viewBox="0 0 160 120"><rect x="54" y="10" width="52" height="100" rx="10"/><path d="M72 20h16"/><rect x="64" y="34" width="32" height="22" rx="3" stroke="#FF4D55"/><path d="M64 66h32M64 76h22" opacity=".5"/><circle cx="80" cy="96" r="5"/></symbol>
+<symbol id="i-api" viewBox="0 0 160 120"><rect x="12" y="40" width="46" height="40" rx="6"/><rect x="102" y="40" width="46" height="40" rx="6"/><path d="M28 54c-5 0-5 12 0 12M42 54c5 0 5 12 0 12" opacity=".6"/><path d="M118 54l-6 6 6 6M132 54l6 6-6 6" opacity=".6"/><path d="M64 52h30m-7-6l7 6-7 6" stroke="#FF4D55"/><path d="M96 70H66m7-6l-7 6 7 6" stroke="#FF4D55"/></symbol>
+<symbol id="i-rev" viewBox="0 0 160 120"><circle cx="70" cy="54" r="30"/><path d="M92 76l30 28"/><path d="M60 46l-9 8 9 8M80 46l9 8-9 8" opacity=".6"/><path d="M110 28l9 9 17-19" stroke="#FF4D55"/></symbol>
+</svg>
+
+<div id="pl" aria-hidden="true"><svg viewBox="-12 -16 621 739"><g class="fin"><polygon points="250,361 250,356 393,356 399,361 511,463 511,458 597,536 597,711" fill="#E5262E"/><polygon points="266.8,368 396.3,368 590,544.1 590,694" fill="#000"/></g><polygon class="w w1" points="0,0 0,404 180,577 180,457 98,371 98,223 250,361 399,361"/><polygon class="w w2" points="456,97 456,212 511,273 511,463 597,541 597,230"/><path class="tr" d="M2,6.5 L397.65,364.5 L593.5,542.55 L593.5,702.5 L258.4,364.5 L397.65,364.5"/><polygon class="fin" points="0,0 401.2,363 390.8,363 0,9.4" fill="#E5262E"/></svg></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header class="nav">
+<div class="wrap">
+<a class="brand" href="#top" aria-label="NIVX"><svg aria-hidden="true"><use href="#nivx"/></svg><b>NIV<span class="x">X</span></b></a>
+<nav class="links" aria-label="Main"><a href="#academy" data-i="n1">الأكاديمية</a><a href="#services" data-i="n2">الخدمات</a><a href="#process" data-i="n3">طريقة العمل</a><a href="#contact" data-i="n4">تواصل</a></nav>
+<div class="acts"><button id="lang" type="button" aria-label="Switch to English">EN</button><a class="btn pri" href="#contact" data-i="cta">ابدأ مشروعك</a></div>
+</div>
+</header>
+
+<main class="page">
+<section class="hero" id="top">
+<div class="wrap">
+<div>
+<p class="kick hf">REDEFINE THE FUTURE</p>
+<h1 class="h1"><span class="ln"><span data-i="h1a">نبرمج المستقبل.</span></span><span class="ln"><span data-i="h1b">ونعلّمك كيف تبنيه.</span></span></h1>
+<p class="lead hf" data-i="hs">NIVX أكاديمية برمجة عملية واستوديو تطوير في مكان واحد. تعلّم من مشاريع حقيقية، أو دعنا نبني فكرتك من الصفر حتى الإطلاق.</p>
+<div class="hb hf"><a class="btn pri mag" href="#academy" data-i="b1">تصفّح الدورات</a><a class="btn mag" href="#services" data-i="b2">اطلب خدمة برمجية</a></div>
+</div>
+<div class="hero-art" aria-hidden="true"><svg><use href="#nivx"/></svg></div>
+</div>
+<div class="scr" aria-hidden="true"><i></i><span data-i="sc">مرّر للأسفل</span></div>
+</section>
+
+<div class="mqw" aria-hidden="true"><div class="mq"><span>PYTHON</span><i>/</i><span>TELEGRAM BOTS</span><i>/</i><span>JAVASCRIPT</span><i>/</i><span>ESP32</span><i>/</i><span>REST APIS</span><i>/</i><span>SQLITE</span><i>/</i><span>AUTOMATION</span><i>/</i><span>WEB APPS</span><i>/</i><span>PYTHON</span><i>/</i><span>TELEGRAM BOTS</span><i>/</i><span>JAVASCRIPT</span><i>/</i><span>ESP32</span><i>/</i><span>REST APIS</span><i>/</i><span>SQLITE</span><i>/</i><span>AUTOMATION</span><i>/</i><span>WEB APPS</span><i>/</i></div></div>
+
+<section id="academy">
+<div class="ghost" aria-hidden="true">ACADEMY</div>
+<div class="wrap">
+<p class="kick rv">ACADEMY</p>
+<h2 class="rv" data-i="a_h">تعلّم البرمجة من الصفر حتى الاحتراف</h2>
+<p class="lead rv" data-i="a_l">مسارات عملية بالعربية. كل درس ينتهي بكود يعمل ومشروع تضيفه إلى معرض أعمالك.</p>
+<div class="tracks">
+<article class="card tr-c tilt rv"><svg class="ill" aria-hidden="true"><use href="#i-py"/></svg><span class="lv" data-i="lv1">مبتدئ</span><h3 data-i="t1">بايثون من الصفر</h3><p data-i="t1d">المتغيرات والشروط والدوال والملفات، مع تمارين يومية.</p></article>
+<article class="card tr-c tilt rv"><svg class="ill" aria-hidden="true"><use href="#i-bot"/></svg><span class="lv" data-i="lv2">متوسط</span><h3 data-i="t2">بوتات تيليجرام</h3><p data-i="t2d">Telebot وقواعد SQLite وربط البوت بالمواقع عبر requests.</p></article>
+<article class="card tr-c tilt rv"><svg class="ill" aria-hidden="true"><use href="#i-web"/></svg><span class="lv" data-i="lv2">متوسط</span><h3 data-i="t3">تطوير الويب</h3><p data-i="t3d">HTML وCSS وJavaScript، ثم واجهات API وقواعد البيانات.</p></article>
+<article class="card tr-c tilt rv"><svg class="ill" aria-hidden="true"><use href="#i-iot"/></svg><span class="lv" data-i="lv3">متقدم</span><h3 data-i="t4">إنترنت الأشياء بـ ESP32</h3><p data-i="t4d">حساسات وشبكات ولوحات تحكم تتواصل مع الإنترنت.</p></article>
+</div>
+</div>
+</section>
+
+<section class="demo">
+<div class="wrap">
+<div>
+<p class="kick rv">LIVE CODE</p>
+<h2 class="rv" data-i="d_h">من أول درس، تكتب كوداً يعمل</h2>
+<p class="lead rv" data-i="d_l">هذا بوت تيليجرام كامل في ستة أسطر. تكتبه بيدك، وتراه يرد عليك.</p>
+</div>
+<div class="stage rv">
+<div class="code"><header><i></i><i></i><i></i><span>bot.py</span></header><pre><span class="cl"><span class="k">import</span> telebot</span><span class="cl"></span><span class="cl">bot = telebot.<span class="f">TeleBot</span>(TOKEN)</span><span class="cl"></span><span class="cl"><span class="c">@bot.message_handler(commands=[</span><span class="s">'start'</span><span class="c">])</span></span><span class="cl"><span class="k">def</span> <span class="f">start</span>(msg):</span><span class="cl">    bot.reply_to(msg, <span class="s">"Welcome to NIVX"</span>)</span><span class="cl"></span><span class="cl">bot.<span class="f">infinity_polling</span>()</span></pre></div>
+<div class="phone"><header><svg aria-hidden="true"><use href="#nivx"/></svg>NIVX Bot</header><div class="msg me">/start</div><div class="msg bot">Welcome to NIVX</div></div>
+<p class="cap" dir="auto" data-i="d_c">عرض توضيحي: الكود وما يظهر في تيليجرام عند تشغيله.</p>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="ghost" aria-hidden="true">SERVICES</div>
+<div class="wrap">
+<p class="kick rv">SERVICES</p>
+<h2 class="rv" data-i="s_h">خدمات برمجية تُبنى لتدوم</h2>
+<p class="lead rv" data-i="s_l">الفريق نفسه الذي يُعلّم يبني منتجك، بكود نظيف وموثّق.</p>
+<div class="svc rv">
+<div class="tabs" role="tablist" aria-label="Services">
+<button class="tab" role="tab" type="button" aria-selected="true" data-s="0" data-i="s1">مواقع وتطبيقات ويب</button>
+<button class="tab" role="tab" type="button" aria-selected="false" data-s="1" data-i="s2">بوتات تيليجرام وأتمتة</button>
+<button class="tab" role="tab" type="button" aria-selected="false" data-s="2" data-i="s3">تطبيقات الجوال</button>
+<button class="tab" role="tab" type="button" aria-selected="false" data-s="3" data-i="s4">أنظمة إنترنت الأشياء</button>
+<button class="tab" role="tab" type="button" aria-selected="false" data-s="4" data-i="s5">ربط الأنظمة وواجهات API</button>
+<button class="tab" role="tab" type="button" aria-selected="false" data-s="5" data-i="s6">استشارات ومراجعة كود</button>
+</div>
+<div class="card pan" role="tabpanel"><div class="pan-in" style="display:contents"><svg class="ill" aria-hidden="true"><use id="pu" href="#i-web"/></svg><h3 id="pt">مواقع وتطبيقات ويب</h3><p id="pd">مواقع سريعة ولوحات تحكم ومتاجر، متجاوبة مع كل الشاشات.</p></div><a class="btn pri" href="#contact" style="margin-top:auto;align-self:flex-start" data-i="b3">اطلب هذه الخدمة</a></div>
+</div>
+</div>
+</section>
+
+<section id="process">
+<div class="ghost" aria-hidden="true">PROCESS</div>
+<div class="wrap">
+<p class="kick rv">PROCESS</p>
+<h2 class="rv" data-i="p_h">من الفكرة إلى الإطلاق في أربع خطوات</h2>
+<div class="proc"><span class="pline" aria-hidden="true"></span><ol>
+<li class="rv"><b>1</b><h3 data-i="p1">نسمع فكرتك</h3><p data-i="p1d">جلسة قصيرة نفهم فيها الهدف والجمهور والميزانية.</p></li>
+<li class="rv"><b>2</b><h3 data-i="p2">نصمّم الحل</h3><p data-i="p2d">واجهات وخطة تقنية وجدول زمني واضح قبل أي سطر كود.</p></li>
+<li class="rv"><b>3</b><h3 data-i="p3">نبني ونختبر</h3><p data-i="p3d">تسليمات أسبوعية تراها بنفسك وتعلّق عليها.</p></li>
+<li class="rv"><b>4</b><h3 data-i="p4">نطلق وندعم</h3><p data-i="p4d">نشر على السيرفر وتدريب فريقك ودعم بعد الإطلاق.</p></li>
+</ol></div>
+</div>
+</section>
+
+<section id="work">
+<div class="wrap">
+<p class="kick rv">WORK WITH US</p>
+<h2 class="rv" data-i="e_h">اختر طريقتك مع NIVX</h2>
+<div class="plans">
+<div class="card plan rv"><h3 data-i="e1">اشتراك الأكاديمية</h3><ul><li data-i="e1a">كل المسارات التعليمية</li><li data-i="e1b">مشاريع تطبيقية أسبوعية</li><li data-i="e1c">مجتمع ودعم على تيليجرام</li></ul><a class="btn" href="#contact" data-i="e1x">اشترك الآن</a></div>
+<div class="card plan hot rv"><h3 data-i="e2">مشروع بسعر ثابت</h3><ul><li data-i="e2a">نطاق عمل وجدول زمني مكتوب</li><li data-i="e2b">تسليمات أسبوعية</li><li data-i="e2c">الكود المصدري ملكك بالكامل</li></ul><a class="btn pri" href="#contact" data-i="e2x">اطلب عرض سعر</a></div>
+<div class="card plan rv"><h3 data-i="e3">فريق مخصّص</h3><ul><li data-i="e3a">مطوّرون يعملون على منتجك</li><li data-i="e3b">اجتماع متابعة أسبوعي</li><li data-i="e3c">صيانة وتطوير مستمر</li></ul><a class="btn" href="#contact" data-i="e3x">تحدّث معنا</a></div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<div class="card ct rv">
+<div>
+<p class="kick">CONTACT</p>
+<h2 data-i="c_h">عندك فكرة؟ لنبنِها معاً.</h2>
+<p class="lead" data-i="c_l">أخبرنا عن مشروعك أو عن الدورة التي تهمّك، ونعود إليك بالخطوة التالية.</p>
+</div>
+<form id="form" novalidate>
+<label><span data-i="f1">الاسم</span><input type="text" name="name" autocomplete="name"></label>
+<label><span data-i="f2">البريد أو معرّف تيليجرام</span><input type="text" name="reach"></label>
+<label><span data-i="f3">ماذا تحتاج؟</span><select name="need"><option data-i="o1">خدمة برمجية</option><option data-i="o2">دورة تعليمية</option><option data-i="o3">استشارة</option></select></label>
+<label><span data-i="f4">تفاصيل الفكرة</span><textarea name="msg" rows="4"></textarea></label>
+<button class="btn pri" type="submit" data-i="f5">إرسال الطلب</button>
+<p id="fnote" role="status"></p>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<a class="brand" href="#top" aria-label="NIVX"><svg aria-hidden="true"><use href="#nivx"/></svg><b>NIV<span class="x">X</span></b></a>
+<nav aria-label="Footer"><a href="#academy" data-i="n1">الأكاديمية</a><a href="#services" data-i="n2">الخدمات</a><a href="#process" data-i="n3">طريقة العمل</a><a href="#contact" data-i="n4">تواصل</a></nav>
+<span dir="ltr">© 2026 NIVX</span>
+</div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
