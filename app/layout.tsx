@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: "NIVX — نستبدل الفوضى بأنظمة تشغّل عملك",
   description:
     "NIVX builds mobile apps, store systems, Telegram bots, and automation for real businesses in Syria and the Arab market.",
-  metadataBase: new URL("https://nivx.co"),
+  metadataBase: new URL("https://nivx.org"),
   openGraph: {
     title: "NIVX — We replace chaos with systems that run your business.",
     description:

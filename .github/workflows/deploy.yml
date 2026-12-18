@@ -1,0 +1,51 @@
+name: Deploy nivx.org
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-nivx-org
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - run: npm ci
+      - run: npm run build
+
+      - name: Upload static export
+        env:
+          SSH_HOST: ${{ secrets.NIVX_SSH_HOST }}
+          SSH_USER: ${{ secrets.NIVX_SSH_USER }}
+          SSH_KEY: ${{ secrets.NIVX_SSH_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.NIVX_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          test -f out/index.html
+          test -f out/ar/index.html
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/nivx_deploy
+          chmod 600 ~/.ssh/nivx_deploy
+          printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 644 ~/.ssh/known_hosts
+          release="$(date -u +%Y%m%d%H%M%S)"
+          ssh -i ~/.ssh/nivx_deploy \
+            -o UserKnownHostsFile=~/.ssh/known_hosts \
+            -o StrictHostKeyChecking=yes \
+            "${SSH_USER}@${SSH_HOST}" \
+            "mkdir -p /var/www/nivx/nivx-org/releases/${release}"
+          tar -C out -czf - . | ssh -i ~/.ssh/nivx_deploy \
+            -o UserKnownHostsFile=~/.ssh/known_hosts \
+            -o StrictHostKeyChecking=yes \
+            "${SSH_USER}@${SSH_HOST}" \
+            "tar -xzf - -C /var/www/nivx/nivx-org/releases/${release} && ln -sfn /var/www/nivx/nivx-org/releases/${release} /var/www/nivx/nivx-org/current && ls -1dt /var/www/nivx/nivx-org/releases/* | tail -n +6 | xargs -r rm -rf"
