@@ -1,16 +1,20 @@
 import HeroSection from "@/components/sections/HeroSection";
+import NumbersSection from "@/components/sections/NumbersSection";
 import ProblemsSection from "@/components/sections/ProblemsSection";
-import SkillsSection from "@/components/sections/SkillsSection";
-import PageEnrichment from "@/components/sections/PageEnrichment";
+import ProductsSection from "@/components/sections/ProductsSection";
+import AcademySection from "@/components/sections/AcademySection";
+import ProcessSection from "@/components/sections/ProcessSection";
 import FinalCTASection from "@/components/sections/FinalCTASection";
 
 export default function HomePage() {
   return (
     <>
       <HeroSection />
+      <NumbersSection />
       <ProblemsSection />
-      <SkillsSection />
-      <PageEnrichment page="home" />
+      <ProductsSection showViewAll />
+      <AcademySection />
+      <ProcessSection />
       <FinalCTASection />
     </>
   );

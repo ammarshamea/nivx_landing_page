@@ -1,5 +1,10 @@
+export type Locale = "ar" | "en";
+
 export const siteConfig = {
+  url: "https://nivx.org",
   images: {
+    mark: "/images/nivx-mark.webp",
+    /** Full-size logo artwork, used for social sharing. */
     logo: "/images/brand-ambient.png",
   },
   /** رقم واتساب — أرقام فقط بدون + أو مسافات (مثال سوريا: 9639xxxxxxxx) */
@@ -8,14 +13,11 @@ export const siteConfig = {
     ar: "مرحباً، أريد الاستفسار عن NIVX",
     en: "Hi, I'd like to inquire about NIVX",
   },
-  /** @deprecated استخدم getWhatsAppUrl() */
-  whatsapp: "#",
-  telegram: "#",
-  demos: {
-    store: "#",
-    time: "#",
-    bots: "#",
+  whatsappAcademyMessage: {
+    ar: "مرحباً، أريد الاستفسار عن مسارات أكاديمية NIVX",
+    en: "Hi, I'd like to ask about NIVX Academy tracks",
   },
+  /** Leave a link as "#" to keep it out of the footer until it is real. */
   social: {
     youtube: "#",
     instagram: "#",
@@ -25,8 +27,8 @@ export const siteConfig = {
   },
 } as const;
 
-export function getWhatsAppUrl(locale: "ar" | "en"): string {
+export function getWhatsAppUrl(locale: Locale, text?: string): string {
   const phone = siteConfig.whatsappPhone.replace(/\D/g, "");
-  const text = encodeURIComponent(siteConfig.whatsappMessage[locale]);
-  return `https://wa.me/${phone}?text=${text}`;
+  const message = encodeURIComponent(text ?? siteConfig.whatsappMessage[locale]);
+  return `https://wa.me/${phone}?text=${message}`;
 }

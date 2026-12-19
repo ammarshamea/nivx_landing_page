@@ -1,7 +1,6 @@
 import { redirect } from "next/navigation";
 
-// Root path redirects to default locale (ar)
-// next-intl middleware handles this for most cases, this is a fallback
+// The site always lives under a language prefix; Arabic is the default.
 export default function RootPage() {
   redirect("/ar");
 }

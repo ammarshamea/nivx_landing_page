@@ -1,27 +1,23 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { getWhatsAppUrl } from "@/lib/site-config";
+import { getWhatsAppUrl, type Locale } from "@/lib/site-config";
 import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
 
 export default function WhatsAppFloatingButton() {
-  const locale = useLocale() as "ar" | "en";
+  const locale = useLocale() as Locale;
   const t = useTranslations("whatsapp");
-  const isRTL = locale === "ar";
-  const href = getWhatsAppUrl(locale);
 
   return (
     <a
-      href={href}
+      href={getWhatsAppUrl(locale)}
       target="_blank"
       rel="noopener noreferrer"
       aria-label={t("ariaLabel")}
       title={t("ariaLabel")}
-      className={`fixed bottom-6 z-[60] flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-lg shadow-[#25D366]/30 hover:shadow-[#25D366]/50 transition-all hover:scale-105 active:scale-95 ${
-        isRTL ? "right-6 sm:right-auto sm:left-6" : "left-6"
-      }`}
+      className="fixed bottom-5 end-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#1fa855] text-white shadow-[0_6px_20px_rgba(0,0,0,0.45)] transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:scale-105 active:scale-95"
     >
-      <WhatsAppIcon className="w-7 h-7" />
+      <WhatsAppIcon className="h-7 w-7" />
     </a>
   );
 }

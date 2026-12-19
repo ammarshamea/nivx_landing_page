@@ -1,448 +1,489 @@
 {
+  "meta": {
+    "title": "NIVX: we build the systems, and teach you how they're built",
+    "description": "NIVX is a software engineering team. Store systems, mobile apps, and WhatsApp and Telegram bots for stores and service businesses, plus a programming academy taught on real projects."
+  },
   "nav": {
     "home": "Home",
-    "demo": "Live Demo",
-    "capabilities": "Capabilities",
-    "services": "Services",
     "products": "Products",
-    "process": "Process",
-    "about": "About Us",
-    "contact": "Contact Us"
+    "services": "Services",
+    "academy": "Academy",
+    "capabilities": "Capabilities",
+    "process": "How we work",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Start a project",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "homeLabel": "NIVX home"
   },
   "hero": {
-    "badge": "Operational systems for real businesses",
-    "h1Line1": "We replace",
-    "h1Accent": "chaos",
-    "h1Line2": "with systems that run your business.",
-    "story": "We build mobile apps, store systems, and WhatsApp bots — all in one platform for your orders, debts, and daily tasks.",
-    "cta": "Start your project",
-    "ctaSecondary": "See our products",
-    "servicesLabel": "Our services",
-    "servicesMore": "View all",
-    "trust": "Built for store owners and service businesses running everything manually.",
-    "previewLabel": "NIVX Store",
-    "previewLive": "Live",
-    "metrics": {
-      "releases": { "value": "12+", "label": "Systems delivered" },
-      "timeline": { "value": "< 14", "label": "Days to prototype" },
-      "reduction": { "value": "40%", "label": "Less manual work" }
-    },
-    "floatOrders": {
-      "label": "Today's orders",
-      "value": "12",
-      "change": "+3 from yesterday"
-    },
-    "floatDebts": {
-      "label": "Due debts",
-      "value": "3",
-      "hint": "Auto reminders"
-    },
-    "scroll": "Scroll down",
-    "pills": {
-      "pill1": "Mobile-ready store system",
-      "pill2": "WhatsApp & Telegram automation",
-      "pill3": "Real-time reports & analytics"
-    }
-  },
-  "stats": {
-    "items": {
-      "releases": { "value": "12+", "label": "Systems & products delivered" },
-      "uptime": { "value": "99%", "label": "Target platform stability" },
-      "reduction": { "value": "40%", "label": "Less manual work" },
-      "timeline": { "value": "< 14", "label": "Days to first prototype" }
-    }
-  },
-  "problems": {
-    "eyebrow": "Problem & Solution",
-    "title": "We know your problem — and build the right fix",
-    "subtitle": "Store owners lose time between WhatsApp and notebooks. We put everything in one simple system.",
-    "problemLabel": "The problem",
-    "solutionLabel": "NIVX solution",
-    "visualAlt": "Before and after NIVX — from chaos to one organized system",
-    "visualCaption": "Before NIVX: manual chaos — After NIVX: one system that runs every day",
-    "cta": "See how we work →",
-    "pairs": {
-      "whatsapp": {
-        "problemTitle": "WhatsApp message chaos",
-        "problemDesc": "Orders scattered across chats, messages get lost, and nobody knows what's due today.",
-        "solutionTitle": "Unified order system",
-        "solutionDesc": "Every order in one place — status, deadline, and notes — without digging through conversations."
+    "line1": "We build the systems.",
+    "line2": "And teach you how they're built.",
+    "sub": "NIVX is a software engineering team. We build store systems, mobile apps, and WhatsApp and Telegram bots for businesses that still run on chats and notebooks. And we teach programming on the same kind of work.",
+    "doors": {
+      "business": {
+        "title": "I run a store or a service",
+        "desc": "Put orders, debts and daily tasks in one system."
       },
-      "debts": {
-        "problemTitle": "Debts on paper and memory",
-        "problemDesc": "Debt records in a notebook or your head — you forget who paid and who didn't.",
-        "solutionTitle": "Smart debt ledger",
-        "solutionDesc": "Track debts and installments automatically with collection reminders and a full history per customer."
-      },
-      "tasks": {
-        "problemTitle": "Forgotten daily tasks",
-        "problemDesc": "Follow-ups, inventory updates, and sending receipts — all delayed or missed.",
-        "solutionTitle": "Daily task board",
-        "solutionDesc": "A clear task list for each day with completion status — nothing slips through the cracks."
-      },
-      "reports": {
-        "problemTitle": "No visibility on performance",
-        "problemDesc": "You don't know what you sold today or where money goes until month-end.",
-        "solutionTitle": "Instant reports",
-        "solutionDesc": "Daily and weekly numbers — sales, debts, and tasks — in one dashboard."
-      }
-    }
-  },
-  "capabilities": {
-    "eyebrow": "Engineering capabilities",
-    "title": "Built for production, not just demos",
-    "subtitle": "NIVX combines software engineering, store systems, and automation for measurable outcomes.",
-    "exploreAll": "Explore all capabilities",
-    "cards": {
-      "store": {
-        "title": "NIVX Store System",
-        "desc": "Orders, debts, installments, and daily tasks — one app for store owners.",
-        "metric": "Main product"
-      },
-      "mobile": {
-        "title": "Mobile Apps",
-        "desc": "Fast iOS & Android experiences with clear UX for your team and customers.",
-        "metric": "React Native · TypeScript"
-      },
-      "bots": {
-        "title": "Bots & Automation",
-        "desc": "Telegram and WhatsApp — auto-replies, alerts, and workflows without manual work.",
-        "metric": "Instant integration"
-      },
-      "time": {
-        "title": "NIVX Time",
-        "desc": "Gaming lounge system — bookings, sessions, and payments in one place.",
-        "metric": "For lounges & services"
-      }
-    }
-  },
-  "services": {
-    "eyebrow": "Our services",
-    "title": "Software solutions for your store or project",
-    "subtitle": "We design, build, and support — from the first needs session to running the system every day.",
-    "learnMore": "Request a quote",
-    "cta": "Contact us now",
-    "items": {
-      "store": {
-        "title": "Store Systems",
-        "desc": "A complete system for orders, debts, and tasks — tailored to how your business runs.",
-        "f1": "Order & delivery management",
-        "f2": "Debt & installment ledger",
-        "f3": "Daily and weekly reports"
-      },
-      "mobile": {
-        "title": "Mobile Apps",
-        "desc": "Fast, clear iOS and Android apps for your customers or team.",
-        "f1": "React Native · TypeScript",
-        "f2": "Full RTL & Arabic support",
-        "f3": "App Store & Google Play release"
-      },
-      "automation": {
-        "title": "WhatsApp & Telegram Automation",
-        "desc": "Smart bots for replies, alerts, and workflows without manual work.",
-        "f1": "Auto-replies to orders",
-        "f2": "Debt collection reminders",
-        "f3": "Integration with your system"
-      },
-      "dashboard": {
-        "title": "Dashboards & SaaS",
-        "desc": "Web platforms to manage operations, users, and data from anywhere.",
-        "f1": "Owner admin panel",
-        "f2": "Multi-role staff access",
-        "f3": "Custom exports & reports"
-      },
-      "consulting": {
-        "title": "Consulting & Planning",
-        "desc": "We analyze your current ops and define what to automate first — before writing code.",
-        "f1": "Needs discovery session",
-        "f2": "Roadmap & KPIs",
-        "f3": "Clear proposal, no surprises"
-      },
-      "support": {
-        "title": "Support & Maintenance",
-        "desc": "The system doesn't stop on launch day — we stay with you after delivery.",
-        "f1": "Updates & bug fixes",
-        "f2": "Fast technical support",
-        "f3": "Continuous improvements"
-      }
-    }
-  },
-  "products": {
-    "eyebrow": "Products & Projects",
-    "title": "Ready-made systems you can customize",
-    "subtitle": "Products we use with real clients — store systems, apps, and automation bots.",
-    "interactiveShowcase": "Interactive Showcase",
-    "tapToPreview": "Tap for live preview",
-    "viewAllProducts": "View all products",
-    "viewAllProjects": "View all projects",
-    "featured": "Featured product",
-    "viewDemo": "View live demo",
-    "projectsTitle": "Projects",
-    "projectsSubtitle": "Real-world implementations with the same polished experience."
-  },
-  "finalCta": {
-    "title": "Want a system that runs every day?",
-    "subtitle": "Tell us what you need — we reply within 24 hours and define the next step together.",
-    "primary": "Start your project",
-    "secondary": "Chat on WhatsApp"
-  },
-  "whatsapp": {
-    "ariaLabel": "Contact us on WhatsApp"
-  },
-  "impact": {
-    "eyebrow": "Real impact",
-    "title": "Systems used daily — not demos only",
-    "subtitle": "We focus on orders, debts, and tasks — the problems you actually face in your store.",
-    "link": "How we deliver →",
-    "stats": {
-      "monitoring": { "value": "24/7", "label": "Support & monitoring ready" },
-      "verticals": { "value": "4+", "label": "Industry verticals" },
-      "speed": { "value": "3×", "label": "Faster than manual ops" },
-      "automation": { "value": "70%", "label": "Process automation potential" }
-    }
-  },
-  "about": {
-    "eyebrow": "About us",
-    "title": "An engineering team that understands stores",
-    "mission": "NIVX is a developer team — not a design agency. We build systems that run your store every day: orders, debts, tasks, and reports.",
-    "story": "We started because store owners run everything on WhatsApp and notebooks. We built NIVX Store, bots, and apps to fix that in one place.",
-    "quote": "\"We build what gets used every morning — not what gets shown once.\"",
-    "link": "See how we work",
-    "since": {
-      "label": "Since",
-      "value": "2024"
-    },
-    "highlight": {
-      "value": "12+",
-      "label": "Systems & products delivered"
-    },
-    "values": {
-      "engineering": {
-        "title": "Engineering first",
-        "desc": "React Native, TypeScript, and production-ready systems — not off-the-shelf templates."
-      },
-      "reality": {
-        "title": "Grounded in reality",
-        "desc": "We understand store ops, debts, and orders — because we build for exactly that."
-      },
-      "speed": {
-        "title": "Fast delivery",
-        "desc": "First prototype in under 14 days — tangible results, quickly."
-      },
-      "partnership": {
-        "title": "Long-term partnership",
-        "desc": "We stay after launch — support, updates, and continuous improvements."
+      "learn": {
+        "title": "I want to learn programming",
+        "desc": "Learn by building the kind of systems we ship."
       }
     }
   },
   "demo": {
-    "title": "This is what replacing WhatsApp chaos looks like.",
-    "badge": "Interactive Preview",
-    "live": "Live",
+    "label": "NIVX Store, simplified. Go ahead, use it.",
+    "title": "NIVX Store",
+    "today": "Today",
+    "viewApp": "The system",
+    "viewCode": "The code",
+    "viewSwitch": "Switch between the system and its code",
+    "tabsLabel": "Sections",
     "tabs": {
       "orders": "Orders",
       "debts": "Debts",
       "tasks": "Tasks"
     },
-    "stats": {
-      "orders": "orders",
+    "summary": {
+      "orders": "open orders",
       "debts": "debts due",
-      "tasks": "open tasks"
+      "tasks": "tasks left"
     },
-    "orders": {
-      "items": [
-        { "id": "001", "name": "Abu Ali — Al Noor Grocery", "amount": "$45", "status": "Pending" },
-        { "id": "002", "name": "Um Khaled — Al Amanah Store", "amount": "$82", "status": "Active" },
-        { "id": "003", "name": "Saleh Hamad — Al Fajr Market", "amount": "$21", "status": "Completed" }
-      ]
+    "status": {
+      "pending": "Pending",
+      "active": "In progress",
+      "done": "Delivered"
     },
-    "debts": {
-      "items": [
-        { "name": "Mohammed Al-Ali", "amount": "$120", "due": "Due today" },
-        { "name": "Khaled Al-Rashid", "amount": "$65", "due": "Due tomorrow" },
-        { "name": "Samir Al-Zahrani", "amount": "$90", "due": "Due this week" }
-      ]
-    },
-    "tasks": {
-      "items": [
-        { "text": "Follow up on Abu Ali's order", "done": false },
-        { "text": "Collect Mohammed's debt", "done": false },
-        { "text": "Update inventory records", "done": true },
-        { "text": "Send end-of-day receipts", "done": true }
-      ]
-    },
-    "cta": "Want a system like this? Start your project."
+    "advance": "Move to next status",
+    "collect": "Mark collected",
+    "collected": "Collected",
+    "undo": "Undo",
+    "orders": [
+      { "id": "001", "name": "Abu Ali, Al Noor Grocery", "amount": "$45", "status": "pending" },
+      { "id": "002", "name": "Um Khaled, Al Amanah Store", "amount": "$82", "status": "active" },
+      { "id": "003", "name": "Saleh Hamad, Al Fajr Market", "amount": "$21", "status": "done" }
+    ],
+    "debts": [
+      { "name": "Mohammed Al-Ali", "amount": "$120", "due": "Due today" },
+      { "name": "Khaled Al-Rashid", "amount": "$65", "due": "Due tomorrow" },
+      { "name": "Samir Al-Zahrani", "amount": "$90", "due": "Due this week" }
+    ],
+    "tasks": [
+      { "text": "Follow up on Abu Ali's order", "done": false },
+      { "text": "Collect Mohammed's debt", "done": false },
+      { "text": "Update inventory records", "done": true },
+      { "text": "Send end-of-day receipts", "done": true }
+    ],
+    "codeNote": "A short sample in TypeScript, the language we build with and teach.",
+    "foot": "Sample data. The real system is set up around how your store works."
   },
-  "proof": {
-    "badge": "Real System UI",
-    "title": "NIVX Store System",
-    "description": "A complete mobile system for store owners — manage orders, debts, installments, and daily tasks from one place.",
-    "status": "In Development",
-    "cta": "Request a Store System Demo",
-    "labels": {
-      "orders": "Orders",
-      "debts": "Debts",
-      "tasks": "Daily Tasks"
-    }
+  "numbers": {
+    "label": "NIVX in numbers",
+    "items": [
+      { "value": "12+", "label": "systems and products delivered" },
+      { "value": "< 14", "label": "days to a first working prototype" },
+      { "value": "40%", "label": "less manual work" },
+      { "value": "99%", "label": "platform stability target" }
+    ]
   },
-  "faq": {
-    "eyebrow": "FAQ",
-    "title": "Quick answers before you start",
-    "subtitle": "Everything you need to know about NIVX — from the store system to timeline and pricing.",
-    "stillHaveQuestions": "Didn't find your answer?",
-    "whatsappCta": "Ask us on WhatsApp",
+  "problems": {
+    "title": "Your store already has a system. It's WhatsApp and a notebook.",
+    "subtitle": "It works until an order gets buried in a chat or a debt gets forgotten. Here is what we replace, one line at a time.",
+    "colProblem": "Today",
+    "colSolution": "With NIVX",
+    "rows": [
+      {
+        "problem": "Orders scattered across chats",
+        "problemDesc": "Messages get buried, and nobody is sure what is due today.",
+        "solution": "One order list",
+        "solutionDesc": "Every order with its status, deadline and notes. No digging through conversations."
+      },
+      {
+        "problem": "Debts kept on paper and in memory",
+        "problemDesc": "You lose track of who paid and who still owes.",
+        "solution": "A debt ledger that reminds for you",
+        "solutionDesc": "Debts and installments tracked per customer, with collection reminders and a full history."
+      },
+      {
+        "problem": "Daily tasks that slip",
+        "problemDesc": "Follow-ups, stock updates and receipts arrive late or not at all.",
+        "solution": "A task board for each day",
+        "solutionDesc": "A clear list every morning, with what is done and what is still open."
+      },
+      {
+        "problem": "Numbers you only see at month-end",
+        "problemDesc": "You can't tell what sold today or where the money went.",
+        "solution": "Reports whenever you ask",
+        "solutionDesc": "Daily and weekly sales, debts and tasks on one screen."
+      }
+    ],
+    "cta": "See how we work"
+  },
+  "products": {
+    "title": "Ready systems. Shaped to your business.",
+    "subtitle": "These are the products we run with real clients. Start from one and we adapt it, or we build from scratch when nothing fits.",
+    "viewAll": "All products",
+    "ask": "Ask about this",
+    "builtWith": "Built with",
     "items": {
-      "what": {
-        "q": "What is NIVX?",
-        "a": "NIVX is a software engineering company that builds operational systems for stores and small businesses — mobile apps, store systems, and automation bots on WhatsApp and Telegram."
-      },
       "store": {
-        "q": "Is NIVX Store System right for my store?",
-        "a": "Yes if you manage daily orders, customer debts, or recurring tasks manually. The system combines orders, debts, and tasks in one app — ideal for retail shops, workshops, and service businesses."
+        "name": "NIVX Store",
+        "for": "Stores and shops",
+        "desc": "A mobile system for store owners. Orders, debts, installments and daily tasks in one app, from taking the order to the end-of-day report.",
+        "alt": "NIVX Store promotional artwork showing the mobile app screens"
       },
-      "timeline": {
-        "q": "How long does development take?",
-        "a": "First working prototype in under 14 days. Full projects typically take 4–8 weeks depending on scope and customizations."
+      "time": {
+        "name": "NIVX Time",
+        "for": "Gaming lounges and service venues",
+        "desc": "Sessions, bookings, payments and daily operations for a gaming lounge, in one place.",
+        "alt": "NIVX Time promotional artwork showing the lounge management app"
       },
-      "pricing": {
-        "q": "How is pricing determined?",
-        "a": "Pricing depends on project scope — number of screens, integrations, and automation. After understanding your needs, we send a clear proposal with no hidden costs."
+      "bots": {
+        "name": "Telegram and WhatsApp bots",
+        "for": "Any business that answers the same messages daily",
+        "desc": "Bots that take orders, send alerts and handle customer follow-ups, connected to your system.",
+        "alt": "Promotional artwork for NIVX Telegram bots and automation"
       },
-      "custom": {
-        "q": "Can you build a custom system for my business?",
-        "a": "Yes. We start from ready products like NIVX Store and customize them, or build from scratch if you have unique requirements."
-      },
-      "start": {
-        "q": "How do I get started?",
-        "a": "Fill the Start Project form at the bottom of the page or message us on WhatsApp. We usually respond within 24 hours and schedule a call to understand your needs."
-      },
-      "support": {
-        "q": "Is there support after launch?",
-        "a": "Yes. We provide monitoring, updates, and technical support after delivery — because the system must run every day, not just on launch day."
+      "mobile": {
+        "name": "Custom mobile apps",
+        "for": "Businesses with their own workflow",
+        "desc": "iOS and Android apps built around how your team works and how your brand looks.",
+        "alt": "Promotional artwork for a NIVX mobile app"
       }
     }
   },
-  "cta": {
-    "title": "Start Your Project with NIVX",
-    "description": "Tell us what you want to build or what problem you want to solve.",
-    "form": {
-      "name": "Your Name",
-      "business": "Business Type",
-      "phone": "Phone or WhatsApp",
-      "message": "Brief project description",
-      "projectType": "Project Type",
-      "projectTypes": {
-        "store": "Store System",
-        "lounge": "Gaming Lounge System",
-        "bot": "Telegram Bot",
-        "app": "Mobile App",
-        "other": "Other"
+  "academy": {
+    "title": "Learn to build what we build.",
+    "subtitle": "NIVX Academy teaches programming the way we practice it: on real systems, with the tools we use every working day.",
+    "body": "You don't start from theory and hope it connects later. You start from a problem a real store has, and you write the code that solves it.",
+    "tracksTitle": "What we teach",
+    "tracks": [
+      {
+        "name": "Mobile apps",
+        "tools": "React Native, TypeScript",
+        "desc": "Build iOS and Android apps with a full Arabic interface."
       },
-      "submit": "Send Project Request"
-    },
-    "response": "We usually respond within 24 hours.",
-    "fit": "Best for stores managing daily orders manually.",
-    "whatsapp": "Contact via WhatsApp"
+      {
+        "name": "Web and dashboards",
+        "tools": "Next.js",
+        "desc": "Fast websites and admin panels people can use from anywhere."
+      },
+      {
+        "name": "Servers and data",
+        "tools": "Node.js, PostgreSQL",
+        "desc": "APIs and databases that keep orders, debts and reports reliable."
+      },
+      {
+        "name": "Bots and automation",
+        "tools": "Telegram, WhatsApp",
+        "desc": "Bots that reply, remind and move work along without anyone typing."
+      }
+    ],
+    "principlesTitle": "How we teach",
+    "principles": [
+      {
+        "title": "Projects first",
+        "desc": "Each topic is tied to something you build and can show."
+      },
+      {
+        "title": "The tools of the job",
+        "desc": "The same languages and frameworks our own systems run on."
+      },
+      {
+        "title": "Taught by the people who ship",
+        "desc": "You learn from the engineers who deliver these systems to clients."
+      }
+    ],
+    "cta": "Ask about tracks and dates",
+    "ctaSecondary": "Explore the academy",
+    "note": "Message us on WhatsApp with what you want to learn and your current level. We reply within 24 hours."
   },
-  "footer": {
-    "tagline": "NIVX builds operational systems for real businesses — mobile apps, store systems, and automation.",
-    "explore": "Explore",
-    "company": "Company",
-    "connect": "Connect",
-    "connectDesc": "Follow our work or reach out directly on WhatsApp.",
-    "whatsappCta": "Chat on WhatsApp",
-    "links": {
-      "demo": "Live Demo",
-      "services": "Services",
-      "capabilities": "Capabilities",
-      "products": "Projects",
-      "store": "Store System",
-      "process": "How We Work",
-      "about": "About Us",
-      "start": "Start Project",
-      "faq": "FAQ"
-    },
-    "education": "Future education content — app development and automation.",
-    "copyright": "© 2026 NIVX. All rights reserved."
+  "services": {
+    "title": "From the first conversation to a system you open every morning.",
+    "subtitle": "We design it, build it, and stay with it. Take one service or combine several.",
+    "cta": "Request a quote",
+    "items": {
+      "store": {
+        "title": "Store systems",
+        "desc": "A complete system for orders, debts and tasks, set up around how your business runs.",
+        "features": ["Order and delivery management", "Debt and installment ledger", "Daily and weekly reports"]
+      },
+      "mobile": {
+        "title": "Mobile apps",
+        "desc": "Fast, clear iOS and Android apps for your customers or your team.",
+        "features": ["React Native and TypeScript", "Full Arabic and right-to-left support", "App Store and Google Play release"]
+      },
+      "automation": {
+        "title": "WhatsApp and Telegram automation",
+        "desc": "Bots for replies, alerts and workflows, so nobody has to type the same thing twice.",
+        "features": ["Automatic replies to orders", "Debt collection reminders", "Connected to your system"]
+      },
+      "dashboard": {
+        "title": "Dashboards and web platforms",
+        "desc": "Web platforms to manage operations, users and data from anywhere.",
+        "features": ["Owner admin panel", "Staff access by role", "Custom exports and reports"]
+      },
+      "consulting": {
+        "title": "Consulting and planning",
+        "desc": "We study how you work today and decide what to automate first, before any code is written.",
+        "features": ["Needs session", "Roadmap and measures of success", "A clear proposal with no surprises"]
+      },
+      "support": {
+        "title": "Support and maintenance",
+        "desc": "The work doesn't end on launch day. We stay with you after delivery.",
+        "features": ["Updates and bug fixes", "Fast technical support", "Continuous improvements"]
+      }
+    }
   },
-  "status": {
-    "inDev": "In Development",
-    "available": "Available",
-    "roadmap": "Roadmap"
-  },
-  "contactInfo": {
-    "eyebrow": "Direct contact",
-    "title": "How to reach us",
-    "subtitle": "Have a question or need a system for your store? Message us — we reply within 24 hours.",
-    "whatsappCta": "Message us on WhatsApp",
-    "processLink": "How do we get started?",
+  "capabilities": {
+    "title": "Built to run daily, not to demo once.",
+    "subtitle": "Software engineering, store systems and automation, combined for results you can measure.",
     "cards": {
-      "whatsapp": {
-        "title": "Direct WhatsApp",
-        "desc": "Fastest way to reach us — send your project brief or problem and we'll reply with an initial plan."
+      "store": {
+        "title": "NIVX Store",
+        "desc": "Orders, debts, installments and daily tasks in one app for store owners.",
+        "metric": "Our main product"
       },
-      "response": {
-        "title": "Reply within 24h",
-        "desc": "We review your request and schedule a needs session — no long waiting."
+      "mobile": {
+        "title": "Mobile apps",
+        "desc": "Fast iOS and Android apps with a clear experience for your team and customers.",
+        "metric": "React Native, TypeScript"
       },
-      "coverage": {
-        "title": "Syria & Arab market",
-        "desc": "Systems built for local stores and services — orders, debts, and daily automation."
+      "bots": {
+        "title": "Bots and automation",
+        "desc": "Telegram and WhatsApp replies, alerts and workflows without manual work.",
+        "metric": "Connects to your system"
+      },
+      "time": {
+        "title": "NIVX Time",
+        "desc": "Bookings, sessions and payments for gaming lounges, in one place.",
+        "metric": "For lounges and services"
       }
     }
   },
   "skills": {
-    "eyebrow": "Our skills",
-    "title": "Technologies we build with",
-    "subtitle": "Proven tools we use to build fast, stable systems — mobile, backend, and automation.",
+    "title": "The tools we build with.",
+    "subtitle": "A small, proven stack for mobile, servers and automation. We know it deeply because we use it on every project.",
+    "colSkill": "Technology",
+    "colUse": "What we use it for",
+    "colLevel": "Proficiency",
     "items": {
-      "reactNative": {
-        "name": "React / RN",
-        "level": "Advanced",
-        "percent": "92%",
-        "desc": "iOS and Android apps — Arabic UI and high performance."
-      },
-      "typescript": {
-        "name": "TypeScript",
-        "level": "Advanced",
-        "percent": "95%",
-        "desc": "Structured, safe code — fewer production bugs."
-      },
-      "nodejs": {
-        "name": "Node.js",
-        "level": "Advanced",
-        "percent": "88%",
-        "desc": "Fast API servers for orders, debts, and reports."
-      },
-      "postgresql": {
-        "name": "PostgreSQL",
-        "level": "Intermediate",
-        "percent": "85%",
-        "desc": "Reliable database for your business data."
-      },
-      "nextjs": {
-        "name": "Next.js",
-        "level": "Advanced",
-        "percent": "90%",
-        "desc": "Fast, optimized websites and admin dashboards."
-      },
-      "telegram": {
-        "name": "Telegram Bots",
-        "level": "Advanced",
-        "percent": "87%",
-        "desc": "Order bots, alerts, and automated workflows."
-      },
-      "whatsapp": {
-        "name": "WhatsApp API",
-        "level": "Intermediate",
-        "percent": "80%",
-        "desc": "Auto-replies and payment reminders for customers."
-      },
-      "uiux": {
-        "name": "UI / UX",
-        "level": "Advanced",
-        "percent": "86%",
-        "desc": "Simple interfaces — store owners focus on work, not the system."
+      "reactNative": { "name": "React / React Native", "level": "Advanced", "percent": "92", "desc": "iOS and Android apps with an Arabic interface and high performance." },
+      "typescript": { "name": "TypeScript", "level": "Advanced", "percent": "95", "desc": "Structured, safe code with fewer bugs in production." },
+      "nodejs": { "name": "Node.js", "level": "Advanced", "percent": "88", "desc": "Fast API servers for orders, debts and reports." },
+      "postgresql": { "name": "PostgreSQL", "level": "Intermediate", "percent": "85", "desc": "A reliable database for your business data." },
+      "nextjs": { "name": "Next.js", "level": "Advanced", "percent": "90", "desc": "Fast websites and admin dashboards." },
+      "telegram": { "name": "Telegram bots", "level": "Advanced", "percent": "87", "desc": "Order bots, alerts and automated workflows." },
+      "whatsapp": { "name": "WhatsApp API", "level": "Intermediate", "percent": "80", "desc": "Automatic replies and payment reminders for customers." },
+      "uiux": { "name": "UI and UX", "level": "Advanced", "percent": "86", "desc": "Simple interfaces, so owners think about the work and not the software." }
+    }
+  },
+  "process": {
+    "title": "Five steps, and you know where you are in each one.",
+    "subtitle": "No jargon. You hear from us every week while we build.",
+    "steps": [
+      { "title": "You get in touch", "desc": "Tell us your problem or idea through the form or WhatsApp." },
+      { "title": "We learn your business", "desc": "A session of 30 to 60 minutes to pin down exactly what you need." },
+      { "title": "You get a clear proposal", "desc": "Scope, timeline and cost in writing, before any commitment." },
+      { "title": "We build, you watch it grow", "desc": "Mobile app, bot or automation, with an update every week. A first prototype in under 14 days." },
+      { "title": "Handover, training, support", "desc": "We deliver the system, train you on it, and stay for updates and fixes." }
+    ]
+  },
+  "impact": {
+    "title": "Used every day, not shown once.",
+    "subtitle": "We work on orders, debts and tasks, because those are the problems a store faces every morning.",
+    "link": "How we deliver",
+    "stats": [
+      { "value": "24/7", "label": "support and monitoring ready" },
+      { "value": "4+", "label": "industries served" },
+      { "value": "3×", "label": "faster than manual work" },
+      { "value": "70%", "label": "of processes can be automated" }
+    ]
+  },
+  "about": {
+    "title": "Engineers who understand how a store runs.",
+    "mission": "NIVX is a team of developers, not a design agency. We build systems that run a business every day: orders, debts, tasks and reports.",
+    "story": "We started in 2024 because we kept seeing store owners run everything on WhatsApp and notebooks. So we built NIVX Store, the bots and the apps to fix that in one place. Then we started teaching others to build the same way.",
+    "quote": "We build what gets opened every morning, not what gets shown once.",
+    "link": "See how we work",
+    "valuesTitle": "What we hold to",
+    "values": [
+      { "title": "Engineering first", "desc": "React Native, TypeScript and production-ready systems, never off-the-shelf templates." },
+      { "title": "Grounded in real work", "desc": "We know store operations, debts and orders because that is exactly what we build for." },
+      { "title": "Fast delivery", "desc": "A first prototype in under 14 days, so you see something real early." },
+      { "title": "A long partnership", "desc": "We stay after launch for support, updates and improvements." }
+    ]
+  },
+  "faq": {
+    "title": "Questions people ask before they start.",
+    "more": "Didn't find your answer?",
+    "whatsappCta": "Ask us on WhatsApp",
+    "items": [
+      { "q": "What is NIVX?", "a": "A software engineering team. We build operational systems for stores and small businesses: mobile apps, store systems, and automation bots on WhatsApp and Telegram. We also teach programming through NIVX Academy." },
+      { "q": "Is NIVX Store right for my store?", "a": "Yes, if you handle daily orders, customer debts or recurring tasks by hand. It puts all three in one app, which suits retail shops, workshops and service businesses." },
+      { "q": "How long does a project take?", "a": "You see a first working prototype in under 14 days. A full project usually takes 4 to 8 weeks, depending on scope and how much we customize." },
+      { "q": "How is the price set?", "a": "By scope: the number of screens, the integrations and the automation involved. Once we understand what you need, you get a written proposal with no hidden costs." },
+      { "q": "Can you build something custom?", "a": "Yes. We either start from a ready product like NIVX Store and adapt it, or build from scratch when your requirements are unique." },
+      { "q": "Is there support after launch?", "a": "Yes. Monitoring, updates and technical support continue after delivery, because the system has to work every day and not only on launch day." },
+      { "q": "How do I join the academy?", "a": "Message us on WhatsApp with what you want to learn and your current level. We'll tell you which track fits and when it starts." },
+      { "q": "How do I get started?", "a": "Fill in the form on the contact page or message us on WhatsApp. We usually reply within 24 hours and set up a call to understand what you need." }
+    ]
+  },
+  "contactInfo": {
+    "title": "Three things to know before you write.",
+    "items": [
+      { "title": "WhatsApp is the fastest way", "desc": "Send a short description of your project or your problem and we answer with a first plan." },
+      { "title": "We reply within 24 hours", "desc": "We read your request and set up a needs session. No long waiting." },
+      { "title": "Syria and the Arab market", "desc": "Our systems are made for local stores and services: orders, debts and daily automation." }
+    ],
+    "whatsappCta": "Message us on WhatsApp"
+  },
+  "form": {
+    "title": "Tell us what you need.",
+    "description": "You don't need a full plan. Describe the problem in your own words. When you press send, WhatsApp opens with your message ready.",
+    "name": "Your name",
+    "namePlaceholder": "e.g. Ahmad",
+    "business": "Your business or field",
+    "businessPlaceholder": "e.g. grocery store, gaming lounge, student",
+    "type": "What are you looking for?",
+    "typePlaceholder": "Choose one",
+    "types": {
+      "store": "A store system",
+      "lounge": "A gaming lounge system",
+      "bot": "A Telegram or WhatsApp bot",
+      "app": "A mobile app",
+      "academy": "Learning programming (Academy)",
+      "other": "Something else"
+    },
+    "message": "What do you want to build or solve?",
+    "messagePlaceholder": "e.g. I lose track of customer debts and want reminders sent automatically.",
+    "submit": "Send on WhatsApp",
+    "required": "Please fill in your name and a short description.",
+    "sentTitle": "WhatsApp opened with your message.",
+    "sentBody": "Press send there and we'll reply within 24 hours. If nothing opened, use the button below.",
+    "openAgain": "Open WhatsApp again",
+    "greeting": "Hello NIVX,",
+    "lineName": "Name",
+    "lineBusiness": "Business",
+    "lineType": "Looking for",
+    "lineMessage": "Details"
+  },
+  "finalCta": {
+    "title": "Ready to replace the notebook?",
+    "subtitle": "Tell us what you need. We reply within 24 hours and agree on the next step together.",
+    "primary": "Start a project",
+    "secondary": "Chat on WhatsApp"
+  },
+  "whatsapp": {
+    "ariaLabel": "Contact us on WhatsApp"
+  },
+  "footer": {
+    "tagline": "We build the systems that run real businesses, and we teach people to build them.",
+    "build": "What we build",
+    "company": "NIVX",
+    "follow": "Follow",
+    "whatsappCta": "Chat on WhatsApp",
+    "switchLocale": "العربية",
+    "copyright": "© 2026 NIVX. All rights reserved."
+  },
+  "pages": {
+    "products": {
+      "title": "Ready systems you can make your own.",
+      "subtitle": "The products we run with real clients, from store systems to gaming lounges.",
+      "more": {
+        "title": "Real products, not ideas on paper.",
+        "body": "Start from a ready product and we adapt it to your store, or we build from scratch if you need something that doesn't exist yet. You see the interface before you commit.",
+        "points": [
+          "NIVX Store: orders, debts, installments and tasks",
+          "NIVX Time: bookings, sessions and payments",
+          "Adapted fully to your type of business",
+          "A preview of the interface before you commit"
+        ]
+      }
+    },
+    "services": {
+      "title": "Software for your store or your project.",
+      "subtitle": "Planning, development and support. Everything a system needs to keep running every day.",
+      "more": {
+        "title": "The whole project, not one piece of it.",
+        "body": "We cover the full cycle: understanding your needs, building, delivering, and running it with you. Combine a store system with a WhatsApp bot and a dashboard, or take only what your business needs now.",
+        "points": [
+          "A free needs session before any commitment",
+          "A clear quote: scope, timeline and deliverables",
+          "Weekly updates during development",
+          "Hands-on training on delivery day",
+          "Technical support after launch"
+        ]
+      }
+    },
+    "capabilities": {
+      "title": "Engineering that is ready for production.",
+      "subtitle": "Mobile, servers, databases and automation, built for real use.",
+      "more": {
+        "title": "Proven technology, built to grow.",
+        "body": "We use modern open-source tools: React Native, TypeScript, Node.js, PostgreSQL and Next.js. Every project is designed for stability, with organized APIs, secure databases and interfaces simple enough for non-technical users.",
+        "points": [
+          "Mobile apps with React Native",
+          "APIs and dashboards with Node.js and Next.js",
+          "Telegram and WhatsApp Business bots",
+          "Reliable PostgreSQL databases"
+        ]
+      }
+    },
+    "process": {
+      "title": "From an idea to a system that runs every day.",
+      "subtitle": "Clear steps. You know what happens at each stage and when to expect results.",
+      "more": {
+        "title": "Open about every stage.",
+        "body": "Five steps take you from the first message to ongoing support. We update you every week while we build, and we hand over a system that is ready to use, with full training.",
+        "points": [
+          "Contact through the form or WhatsApp",
+          "A needs session of 30 to 60 minutes",
+          "A clear technical and financial proposal",
+          "Building with weekly updates",
+          "Delivery, training and support"
+        ]
+      }
+    },
+    "about": {
+      "title": "Engineers who understand how a store runs.",
+      "subtitle": "We are developers, not a design agency. We build the systems real businesses run on every day.",
+      "more": {
+        "title": "Where we focus.",
+        "body": "We work for the Arab market: stores, workshops, services and lounges, the places where daily disorder costs real time and money.",
+        "points": [
+          "An engineering team: React Native, TypeScript, Node.js",
+          "12+ systems and products delivered",
+          "Focused on local stores and services",
+          "A long partnership, not a one-off project"
+        ]
+      }
+    },
+    "contact": {
+      "title": "Start the conversation. We reply within 24 hours.",
+      "subtitle": "An idea, a daily problem, a quote, or a question about the academy. Write to us through the form or WhatsApp.",
+      "more": {
+        "title": "How to get a faster answer.",
+        "body": "The clearer your description, the more precise our reply. Mention your type of business, what bothers you most each day, and whether you need a store system, an app, a bot, or a place in the academy.",
+        "points": [
+          "A reply within 24 business hours",
+          "A first consultation with no obligation",
+          "A clear proposal once we understand your needs"
+        ]
+      }
+    },
+    "academy": {
+      "title": "Learn programming by building real systems.",
+      "subtitle": "NIVX Academy is for people who want to write software that someone uses, taught by the team that ships it.",
+      "more": {
+        "title": "Who it is for.",
+        "body": "You don't need a computer science degree. You need time, patience and a reason to build. Tell us where you are now and we'll point you to the right starting track.",
+        "points": [
+          "Beginners who want a practical first path into programming",
+          "Students who want real projects beside their studies",
+          "Store and business owners who want to understand their own systems"
+        ]
       }
     }
   }

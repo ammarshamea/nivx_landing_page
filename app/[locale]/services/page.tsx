@@ -1,6 +1,6 @@
 import PageBanner from "@/components/sections/PageBanner";
 import ServicesSection from "@/components/sections/ServicesSection";
-import PageEnrichment from "@/components/sections/PageEnrichment";
+import PageMore from "@/components/sections/PageMore";
 import ProcessSection from "@/components/sections/ProcessSection";
 import FinalCTASection from "@/components/sections/FinalCTASection";
 
@@ -9,8 +9,8 @@ export default function ServicesPage() {
     <>
       <PageBanner page="services" />
       <ServicesSection hideHeader />
-      <PageEnrichment page="services" />
-      <ProcessSection hideHeader />
+      <PageMore page="services" />
+      <ProcessSection />
       <FinalCTASection />
     </>
   );
