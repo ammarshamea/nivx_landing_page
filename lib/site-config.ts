@@ -10,11 +10,11 @@ export const siteConfig = {
   /** رقم واتساب — أرقام فقط بدون + أو مسافات (مثال سوريا: 9639xxxxxxxx) */
   whatsappPhone: "963900000000",
   whatsappMessage: {
-    ar: "مرحباً، أريد الاستفسار عن NIVX",
+    ar: "مرحبا، بدّي أستفسر عن NIVX",
     en: "Hi, I'd like to inquire about NIVX",
   },
   whatsappAcademyMessage: {
-    ar: "مرحباً، أريد الاستفسار عن مسارات أكاديمية NIVX",
+    ar: "مرحبا، بدّي أسأل عن مسارات أكاديمية NIVX",
     en: "Hi, I'd like to ask about NIVX Academy tracks",
   },
   /** Leave a link as "#" to keep it out of the footer until it is real. */

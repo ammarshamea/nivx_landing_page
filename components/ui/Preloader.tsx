@@ -85,9 +85,9 @@ export default function Preloader({ onComplete }: Props) {
       <div className="flex flex-col items-center gap-4 w-56">
         <p
           ref={taglineRef}
-          className="text-white/30 text-xs tracking-widest uppercase text-center opacity-0"
+          className="text-white/60 text-sm text-center opacity-0"
         >
-          نستبدل الفوضى بأنظمة تشغّل عملك
+          منبني الأنظمة ومنعلّمك كيف بتنبنى
         </p>
 
         <div className="w-full h-px bg-white/10 relative overflow-hidden rounded-full">
